@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+.astro/
+.vercel/
+.wrangler/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & caches
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+.cache/
+.turbo/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
